@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Vijay 👋
 
-<!--
-**vishvagvijay/vishvagvijay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Systems student at Virginia Commonwealth University.
 
-Here are some ideas to get you started:
+I'm interested in Data Analytics, Artificial Intelligence, Business Intelligence, and Full-Stack Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Python
+- SQL
+- JavaScript
+- Power BI
+- Pandas
+- Excel
+- Git
+- GitHub
+- HTML
+- CSS
+- Flask
+- Streamlit
+
+## Featured Projects
+
+- Healthcare Payment Integrity Analytics
+- Data Quality Automation Platform
+- Inventory Management System
+- AI Resume Analyzer
+
+## Contact
+
+LinkedIn-  linkedin.com/in/vijaydj3
+
+Email- vishvagvijay@gmail.com
