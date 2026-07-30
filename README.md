@@ -28,6 +28,6 @@ I'm interested in Data Analytics, Artificial Intelligence, Business Intelligence
 
 ## Contact
 
-LinkedIn-  linkedin.com/in/vijaydj3
+LinkedIn-  linkedin.com/in/vijaydj3/ 
 
 Email- vishvagvijay@gmail.com
